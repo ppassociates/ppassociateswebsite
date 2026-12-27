@@ -212,9 +212,12 @@
         </p>
       </address>
     </div>
-    <form class="contact-form" action="https://formsubmit.co/ppassociates64@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="New enquiry – P&P Associates website">
-      <input type="hidden" name="_template" value="table">
+    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="906de924-00db-45ef-b070-ebf0650fce0c">
+      <input type="hidden" name="subject" value="New enquiry – P&P Associates website">
+      <input type="hidden" name="from_name" value="P&P Associates Website">
+      <input type="hidden" name="redirect" value="https://pp-associates-website.vercel.app/?enquiry=sent#contact">
+      <input type="checkbox" name="botcheck" class="hidden" style="display:none">
       <label>Full Name *<input type="text" name="name" required autocomplete="name" placeholder="Your name"></label>
       <label>Email *<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label>
       <label>Phone<input type="tel" name="phone" autocomplete="tel" placeholder="+91 ..."></label>

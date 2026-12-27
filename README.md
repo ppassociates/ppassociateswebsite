@@ -11,7 +11,7 @@ Plain HTML / CSS / JS — no build step. `index.html` is at the root.
 - `sitemap.xml`, `robots.txt`, `vercel.json`
 
 ## Contact form
-The form posts to FormSubmit: `https://formsubmit.co/ppassociates64@gmail.com`
+The form posts to Web3Forms (access key in index.html), delivering to ppassociates64@gmail.com
 - **One-time activation:** after the first submission, open the “Activate Form”
   email sent to ppassociates64@gmail.com (check spam) and click the link.
   After that, enquiries arrive by email directly.
