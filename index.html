@@ -212,7 +212,7 @@
         </p>
       </address>
     </div>
-    <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value="906de924-00db-45ef-b070-ebf0650fce0c">
       <input type="hidden" name="subject" value="New enquiry – P&P Associates website">
       <input type="hidden" name="from_name" value="P&P Associates Website">
@@ -236,7 +236,8 @@
       </label>
       <label>Message *<textarea name="message" rows="5" required minlength="10" placeholder="How can we help?"></textarea></label>
       <button class="btn btn-gold btn-block" type="submit">Send Enquiry</button>
-      <p class="form-note">Submitting opens a confirmation from our form service. Your details are used only to respond to your enquiry.</p>
+      <div id="form-result" role="status" aria-live="polite" style="display:none;padding:14px 16px;border-radius:8px;margin-top:12px;font-weight:600"></div>
+      <p class="form-note">Your details are used only to respond to your enquiry.</p>
     </form>
   </div>
 </section>
