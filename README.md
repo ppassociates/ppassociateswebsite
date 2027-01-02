@@ -47,7 +47,7 @@ Vercel redeploys automatically.
 - Founder: CA Lakshmi Prasanna Duggasani · 4 years experience
 - Specialisations: Accounting, Taxation, Auditing, Financial Advisory
 - 5/6/67, Bogudupalli, Pulivendula, Andhra Pradesh – 516390
-- Phone / WhatsApp: +91 86398 51647 · ppassociates64@gmail.com
+- Email: ppassociates64@gmail.com
 - Hours: Monday–Sunday, 8:00 AM–8:00 PM IST
 - Instagram: https://www.instagram.com/pp_associates_/
 - LinkedIn: https://www.linkedin.com/company/ppassociates64/

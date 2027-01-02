@@ -43,7 +43,7 @@ document.addEventListener('DOMContentLoaded', function () {
           form.reset();
         } else { throw new Error(data.message || 'failed'); }
       }).catch(function () {
-        result.textContent = 'Sorry, your enquiry could not be sent. Please call or WhatsApp us on +91 86398 51647, or email ppassociates64@gmail.com.';
+        result.textContent = 'Sorry, your enquiry could not be sent. Please message us on WhatsApp, or email ppassociates64@gmail.com.';
         result.style.background = '#fdecea'; result.style.color = '#7f1d1d'; result.style.border = '1px solid #d93025';
       }).finally(function () {
         result.style.display = 'block';
